@@ -10,11 +10,11 @@ I'm currently a student at CrewCode. I am 20 years old.
 
 Things I enjoy doing:
 
--Playing drums and guitar
--Video Games
--Traveling
--Trying new foods
--Watching anime and movies
--Listening to music
--Going to concerts
+- Playing drums and guitar
+- Video Games
+- Traveling
+- Trying new foods
+- Watching anime and movies
+- Listening to music
+- Going to concerts
 

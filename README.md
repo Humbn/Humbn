@@ -1,16 +1,20 @@
-## Hi there 👋
+## Roberto Duran
+Welcome to my bio!
 
-<!--
-**Humbn/Humbn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently a student at CrewCode. I am 20 years old.
+  I was born in Miami, Florida. I came to Memphis at the age of 9 so I was basically raised her in Memphis.
 
-Here are some ideas to get you started:
+## Skils
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+Things I enjoy doing:
+
+-Playing drums and guitar
+-Video Games
+-Traveling
+-Trying new foods
+-Watching anime and movies
+-Listening to music
+-Going to concerts
+
